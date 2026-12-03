@@ -9,12 +9,13 @@
 #     - {label: Preprint, url: https://...}
 #     - {label: Code, url: https://...}
 
-- title: Prostate cancer phenotypes determined from circulating tumor DNA associate with outcomes to 177Lu-PSMA-617 therapy
-  authors: ""
-  venue: AACR Annual Meeting, late-breaking abstract
+- title: Prostate Cancer Phenotypes Determined from Circulating Tumor DNA Associate with Imaging Parameters and Outcomes to 177Lu-PSMA-617 Therapy
+  authors: "Patton RD, McDeed AP, Ghodsi A, Owens L, Galipeau PC, Persse T, Bankhead A, Hanson W, Chandra P, Coleman I, Itagi P, **Pawar A**, Adil M, Sayar E, Wong SQ, Dumpit RF, Gulati R, Lang JM, Quigley D, Etzioni R, Morrissey C, Chen DL, Haffner MC, Schweizer MT, Raychaudhuri R, Iravani A, Ha G, Nelson PS"
+  venue: Cancer Research (online ahead of print)
   year: 2026
   links:
-    - {label: Google Scholar, url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=99TMfs0AAAAJ&citation_for_view=99TMfs0AAAAJ:u5HHmVD_uO8C"}
+    - {label: PubMed, url: "https://pubmed.ncbi.nlm.nih.gov/43118349/"}
+    - {label: DOI, url: "https://doi.org/10.1158/0008-5472.CAN-26-3081"}
 
 - title: Gene expression inference from cell-free DNA using uncertainty-aware deep learning
   authors: "Robert D. Patton, A. Patrick McDeed, Alexander Netzley, **Aditya Pawar**, Thomas W. Persse, Akira Nair, Patricia C. Galipeau, Ilsa M. Coleman, Pushpa Itagi, Pooja Chandra, Erolcan Sayar, Mohamed Adil, Manasvita Vashisth, Joseph B. Hiatt, Ruth Dumpit, Lori Kollath, Ridvan Arda Demirci, Alireza Ghodsi, Hung-Ming Lam, Colm Morrissey, Delphine L. Chen, Michael T. Schweizer, Amir Iravani, Andrew C. Hsieh, David MacPherson, Michael C. Haffner, Peter S. Nelson, Gavin Ha"

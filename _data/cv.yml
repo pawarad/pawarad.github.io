@@ -39,7 +39,7 @@ experience:
     bullets:
     - text: 'Shared pipelines: converted the lab''s genomics workflows into containerized Nextflow DSL2 pipelines on SLURM HPC and AWS, with GPU (L40S) execution using NVIDIA Parabricks, cutting runtime from 1 week to 12 hours (14x).'
     - text: 'Algorithms: added GPU-accelerated joint multi-sample calling to ichorCNA (1k+ citations) and new features to TITAN (400+ citations), collaborating toward inclusion of both in Parabricks.'
-    - text: 'Clinical genomics: led genomic analysis across all cohorts of the longitudinal Pluvicto ctDNA study (SNVs, SVs, haplotypes, comut plots), supporting an AACR 2026 abstract and the manuscript revisions.'
+    - text: 'Clinical genomics: led genomic analysis across all cohorts of the longitudinal Pluvicto ctDNA study (SNVs, SVs, haplotypes, comut plots), reported in a 2026 Cancer Research paper.'
 - role: Senior Data Science Consultant
   org: The James Cancer Center, Ohio State University
   place: Columbus, OH
@@ -94,7 +94,7 @@ experience:
     - text: Built Shiny applications for biomarker and target discovery and a single-cell sequencing pipeline on AWS.
 publications:
 - Adil, Hanratty, **Pawar**, et al. Decoding gene expression from cell-free DNA methylation profiles. Manuscript in revision.
-- Prostate cancer phenotypes determined from circulating tumor DNA associate with outcomes to 177Lu-PSMA-617 therapy. AACR Annual Meeting 2026, late-breaking abstract.
+- Patton, McDeed, Ghodsi, Owens, Galipeau, Persse, Bankhead, Hanson, Chandra, Coleman, Itagi, **Pawar**, et al. Prostate cancer phenotypes determined from circulating tumor DNA associate with imaging parameters and outcomes to 177Lu-PSMA-617 therapy. Cancer Research, 2026 (online ahead of print).
 - Patton, McDeed, Netzley, **Pawar**, et al. Gene expression inference from cell-free DNA using uncertainty-aware deep learning. bioRxiv preprint, 2026.
 education:
 - degree: Master of Science in Applied Mathematics
